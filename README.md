@@ -10,9 +10,9 @@ Somos um estúdio de desenvolvimento de jogos independente localizado no Brasil.
 
 - 🎮GDScript - Godot;
 - 🎨Libresprite;
-- 🎶Beepbox
-- 📋Notion
-- 💄Figma
+- 🎶Beepbox;
+- 📋Notion;
+- 💄Figma.
 
  [![Godot Engine](https://img.shields.io/badge/Godot-%23FFFFFF.svg?logo=godot-engine)](#) [![Notion](https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff)](#) [![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)](#)
 <br/>
